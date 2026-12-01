@@ -7,7 +7,7 @@
 A definition for CodeSystem 'https://x12.org/codes/service-type-codes' could not be found, so the code cannot be validated
 A definition for CodeSystem 'https://www.nubc.org/CodeSystem/RevenueCodes' could not be found, so the code cannot be validated
 A definition for CodeSystem 'https://www.nubc.org/CodeSystem/TypeOfBill' could not be found, so the code cannot be validated
-WARNING: MedicationRequest/PCT-MedicationRequest-1: MedicationRequest.medication.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://www.nlm.nih.gov/research/umls/rxnorm' version '05062024' could not be found, so the code cannot be validated. Valid versions: 03022026
+WARNING: MedicationRequest/PCT-MedicationRequest-1: MedicationRequest.medication.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://www.nlm.nih.gov/research/umls/rxnorm' version '05062024' could not be found, so the code cannot be validated. Valid versions:%
 
 Binding http://hl7.org/fhir/ValueSet/mimetypes|4.0.1 could not be expanded
 
