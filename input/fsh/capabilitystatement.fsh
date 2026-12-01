@@ -21,8 +21,8 @@ Usage: #definition
 * kind = #requirements
 * imports = "http://hl7.org/fhir/us/core/CapabilityStatement/us-core-server|7.0.0"
 * fhirVersion = #4.0.1
-* format[0] = #json
-* format[+] = #xml
+* format[0] = #application/json
+* format[+] = #application/xml
 * format[0].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * format[=].extension.valueCode = #SHALL
 * format[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
